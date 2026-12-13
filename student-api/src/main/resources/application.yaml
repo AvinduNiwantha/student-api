@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: student-api
+  datasource:
+    url: jdbc:h2:file:./data/studentdb
+    username: sa
+    password: "Avindu1234"
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+  h2:
+    console:
+      enabled: true
